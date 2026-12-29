@@ -339,6 +339,35 @@ validate a Verifiable Digital Credential.
 
 # Architecture
 
+## The Issuer-Holder-Verifier Model
+
+This architecture builds on the issuer-holder-verifier model introduced in
+the Verifiable Credentials Data Model {{VCDM2}} and shown in
+{{fig-three-party}}.
+
+~~~ aasvg
++--------+  issue credential  +--------+  present proof  +----------+
+| Issuer +------------------->| Holder +---------------->| Verifier |
++--------+                    +--------+                 +----------+
+~~~
+{: #fig-three-party title="The Issuer-Holder-Verifier Model"}
+
+Issuer:
+: Creates a credential containing claims about a subject, signs it, and
+delivers it to the holder.
+
+Holder:
+: Receives credentials from issuers, keeps them, and decides which claims to
+present to which verifiers.
+
+Verifier:
+: Receives a presentation from the holder and checks that it was derived from
+a credential signed by the issuer.
+
+The issuer does not need to take part when the holder presents a credential:
+the verifier relies on the issuer's signature rather than on a request to the
+issuer.
+
 ## Actor Descriptions
 
 ### Presentation Mediator (Credential Presentation User Agent)
