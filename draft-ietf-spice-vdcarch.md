@@ -42,19 +42,6 @@ author:
      country: Germany
 
 informative:
-  DIDKEY:
-    title: The did:key Method v0.9
-    author:
-      -
-        ins: D. Longley
-        name: Dave Longley
-      -
-        ins: D. Zagidulin
-        name: Dmitri Zagidulin
-      -
-        ins: M. Sporny
-        name: Manu Sporny
-    target: https://w3c-ccg.github.io/did-key-spec/
   TSL: I-D.ietf-oauth-status-list
   SAML: OASIS.sstc-core
   OPENIDC:
@@ -169,6 +156,7 @@ informative:
         name: Michael B. Jones
     target: https://www.w3.org/TR/vc-jose-cose/
   SDJWT: RFC9901
+  SDCWT: I-D.ietf-spice-sd-cwt
   OIDC4VP:
     title: OpenID for Verifiable Presentations 1.0
     author:
@@ -415,10 +403,6 @@ presentation proof was derived.
 Note that this is often termed 'holder' binding because the mediator is a user
 agent for the holder.
 
-Mediator binding is commonly achieved by including a key controlled by the
-mediator in the credential, either directly or by means of an identifier that
-resolves to that key, such as a did:key identifier {{DIDKEY}}.
-
 ### Selective Disclosure
 
 A conformant implementation SHOULD identify a format for representing digital
@@ -463,7 +447,8 @@ cryptographically bound both to the issuer and to the mediator to which it is
 issued.
 
 Examples of formats for verifiable digital credentials include the Verifiable
-Credentials Data Model {{VCDM2}}, secured using {{VCJOSE}}, and {{SDJWT}}.
+Credentials Data Model {{VCDM2}}, secured using {{VCJOSE}}, {{SDJWT}}, and
+{{SDCWT}}.
 
 A presentation proof can be:
 1. Based on data present in a single credential.
@@ -640,10 +625,10 @@ the thinking around trust and identity in general and this topic in particular.
    - OID4VP and OID4VCI -> 1.0 final specifications
    - OpenID Connect Core -> errata set 2
    - ARF -> version 3.0.0
-   - did:key -> v0.9
    - Fixed author names and target URLs
 * Added in-text citations for all references
 * Moved all references to informative
+* Added SD-CWT reference
 
 -02
 
