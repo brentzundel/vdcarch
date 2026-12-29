@@ -416,7 +416,7 @@ agent for the holder.
 ### Selective Disclosure
 
 A conformant implementation SHOULD identify a format for representing digital
-credentials that make it possible for the holder to select a subset of the
+credentials that makes it possible for the holder to select a subset of the
 claims in the credential for inclusion in a presentation proof.
 
 Note: there are situations where selective disclosure isn't applicable, for
