@@ -238,9 +238,9 @@ secure, efficient, and privacy-preserving mechanisms for their use.
 Traditional federated identity systems often rely on intermediaries or
 delegation, which can compromise user privacy or introduce inefficiencies. This
 document presents an architecture for direct presentation flows, where
-credentials are presented directly to verifiers without unnecessary
-intermediaries, empowering the credential subject or their authorized
-representative to maintain control over the credential's use.
+credentials are issued to holders before being presented directly to verifiers
+without unnecessary intermediaries, empowering the holder to maintain control
+over the credential's use.
 
 At the heart of this architecture is the presentation mediator, an active
 software component responsible for facilitating secure and privacy-aware
