@@ -267,7 +267,9 @@ Credential Subject:
 or object.
 
 Holder:
-: TBD
+: The actor that receives a credential from an issuer and delivers a
+presentation to a verifier. While often the credential subject, the holder
+could also be a party authorized to present claims about the subject.
 
 Issuance:
 : The process of cryptographically signing a Verifiable Digital Credential,
@@ -318,11 +320,6 @@ Presentation Protocol:
 : An application-layer protocol used between a Verifier and a Credential Manager
 to request claims from one or more Verifiable Digital Credentials.
 
-Holder:
-: The actor that receives a credential from an issuer and delivers a
-presentation to a verifier. While often the credential subject, the holder
-could also be a party authorized to present claims about the subject.
-
 Verifiable Digital Credential (VDC):
 : A cryptographically verifiable, tamper-evident assertion of claims about a
 subject, signed by an Issuer. VDCs are issued to a Holder, stored in a
@@ -367,6 +364,10 @@ a credential signed by the issuer.
 The issuer does not need to take part when the holder presents a credential:
 the verifier relies on the issuer's signature rather than on a request to the
 issuer.
+
+Though conceptually helpful as an overview, the issuer-holder-verfier model must
+be extended with additional roles and definitions in order have the detail
+needed for a useful architecture.
 
 ## Actor Descriptions
 
