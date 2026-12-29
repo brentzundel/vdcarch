@@ -485,7 +485,7 @@ information from those credentials is then presented to verifiers. This
 architecture focuses on direct presentation, but it also accommodates
 variations such as delegated and assisted presentations.
 
-## Direct Presentation Flow
+## Basic Credential Flow
 ~~~ aasvg
 
  +------+            +--------+            +------+      +--------+
