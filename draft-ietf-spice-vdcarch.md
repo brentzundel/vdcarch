@@ -432,21 +432,18 @@ the disclosed claims, the identity of the issuer, and the validity of the
 proof.
 
 Unlinkability towards a single verifier:
-: A verifier MUST NOT be able to determine, from the presentation proofs
+: A verifier SHOULD NOT be able to determine, from the presentation proofs
 alone, that two presentations it received were derived from the same
 credential or produced by the same mediator.
 
 Unlinkability between verifiers:
-: Verifiers that share the presentation proofs they receive MUST NOT be able
+: Verifiers that share the presentation proofs they receive SHOULD NOT be able
 to determine, from those proofs alone, that the proofs were derived from the
 same credential or produced by the same mediator.
 
-These properties do not apply when the disclosed claims themselves identify
-the subject or link presentations, for example when the holder chooses to
-disclose a name or a unique identifier.
-
-One way to provide both properties is to issue a batch of credentials, each
-of which is used for only one presentation.
+Note: These properties do not apply when the disclosed claims themselves
+identify the subject or link presentations, for example when the holder chooses
+to disclose a name or a unique identifier.
 
 ### Revocation
 
