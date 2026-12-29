@@ -408,7 +408,8 @@ agent for the holder.
 A conformant implementation SHOULD identify a format for representing digital
 credentials that make it possible for the holder to select a subset of the
 claims in the credential for inclusion in a presentation proof. Selective
-Disclosure for JSON Web Tokens {{SDJWT}} is one example of such a format.
+Disclosure for JSON Web Tokens {{SDJWT}} and Selective Disclosure CBOR Web
+Tokens {{SDCWT}} are examples of such formats.
 
 Note: there are situations where selective disclosure isn't applicable, for
 instance when the holder is legally compelled to present a credential.
@@ -447,7 +448,7 @@ cryptographically bound both to the issuer and to the mediator to which it is
 issued.
 
 Examples of formats for verifiable digital credentials include the Verifiable
-Credentials Data Model {{VCDM2}}, secured using {{VCJOSE}}, {{SDJWT}}, and
+Credentials Data Model {{VCDM2}} secured using {{VCJOSE}}, {{SDJWT}}, and
 {{SDCWT}}.
 
 A presentation proof can be:
