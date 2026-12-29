@@ -457,7 +457,7 @@ A presentation proof can be:
 1. Based on the result of computations made on a set of credentials.
 
 One example is a presentation proof that a subject is legally permitted to take
-driving lessons. This is a binary attribute which is the result of a computation
+driving lessons. This is a binary value which is the result of a computation
 involving knowledge of both the biological age of the subject as well as legal
 restrictions that apply to the jurisdiction where the verifier is operating.
 
