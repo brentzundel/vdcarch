@@ -365,9 +365,9 @@ The issuer does not need to take part when the holder presents a credential:
 the verifier relies on the issuer's signature rather than on a request to the
 issuer.
 
-Though conceptually helpful as an overview, the issuer-holder-verfier model must
-be extended with additional roles and definitions in order have the detail
-needed for a useful architecture.
+Though conceptually helpful as an overview, the issuer-holder-verifier model
+needs to be extended with additional roles and definitions in order to have the
+detail needed for a useful architecture.
 
 ## Actor Descriptions
 
